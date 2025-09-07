@@ -1,0 +1,91 @@
+/*this creates a flexible grid in the div*/
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+/*Individual card*/
+.card {
+  background: white;
+  border: 2px solid #ccc;
+  border-radius: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 10px;
+  cursor: pointer;
+  transition: transform .2s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  border-color: #0077ff;
+}
+
+.card img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8%;
+}
+
+.card p {
+  margin-top: 80x;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/*css for the Scoreboard*/
+.scoreboard {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0.5rem 1rem;
+}
+.scoreboard .score,
+.scoreboard .best {
+  text-align: center;
+  background: rgba(255,255,255,0.04);
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  min-width: 64px;
+}
+.scoreboard .label {
+  font-size: 0.7rem;
+  color: #aaa;
+}
+.scoreboard .value {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.game-container {
+  padding: '20px';
+  font-Family: 'Arial, sans-serif'; 
+}
+.game-title {
+  text-align: 'center';
+  color: '#ff6b6b'; 
+}
+.game-instructions {
+  text-align: 'center';
+  margin-bottom: '20px';
+}
+
+/* Container making sure the instruction matches with the score board */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content:space-between;
+}
+
+.game-message {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  background-color: #ffefc2;
+  border: 2px solid #f5c518;
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+  color: #333;
+}
